@@ -1,0 +1,9 @@
+D:\C#\Lab03-02\Lab03-02\bin\Debug\Lab03-02.exe.config
+D:\C#\Lab03-02\Lab03-02\bin\Debug\Lab03-02.exe
+D:\C#\Lab03-02\Lab03-02\bin\Debug\Lab03-02.pdb
+D:\C#\Lab03-02\Lab03-02\obj\Debug\Lab03-02.csproj.AssemblyReference.cache
+D:\C#\Lab03-02\Lab03-02\obj\Debug\Lab03_02.Properties.Resources.resources
+D:\C#\Lab03-02\Lab03-02\obj\Debug\Lab03-02.csproj.GenerateResource.cache
+D:\C#\Lab03-02\Lab03-02\obj\Debug\Lab03-02.csproj.CoreCompileInputs.cache
+D:\C#\Lab03-02\Lab03-02\obj\Debug\Lab03-02.exe
+D:\C#\Lab03-02\Lab03-02\obj\Debug\Lab03-02.pdb
